@@ -31,7 +31,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-2 text-xl sm:text-2xl md:text-3xl text-white/90 font-semibold tracking-wide">
-            Travel More. Explore Deeper. Share Better.
+            Travel More.Explore Deeper. Share Better.
           </p>
 
           <div className="mt-10 flex items-center justify-start space-x-6">
@@ -46,7 +46,7 @@ export default function Hero() {
               onClick={() => navigate("/explore")}
               className="px-8 py-3.5 border border-white/40 text-white rounded-2xl bg-white/5 hover:bg-white/10 font-medium text-xl backdrop-blur-sm transition-all"
             >
-              Learn More
+              Learn More...
             </button>
           </div>
         </div>
